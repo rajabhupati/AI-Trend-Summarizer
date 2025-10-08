@@ -1,0 +1,19 @@
+# Add/remove sources as you like. RSS sources do not require API keys.
+rss:
+  - https://openai.com/blog/rss.xml
+  - https://ai.googleblog.com/feeds/posts/default
+  - https://www.huggingface.co/blog/feed.xml
+  - https://ai.facebook.com/blog/rss/
+  - https://research.ibm.com/blog/rss.xml
+  - https://www.deepmind.com/blog/rss.xml
+  - https://stability.ai/blog?format=rss
+  - https://arxiv.org/rss/cs.AI
+  - https://arxiv.org/rss/cs.LG
+  - https://www.microsoft.com/en-us/research/feed/
+  - https://www.databricks.com/blog/index.xml
+  - https://feeds.feedburner.com/MachineLearningMastery
+hacker_news:
+  enabled: true
+  # Uses Algolia HN Search API (no key required)
+  query: "AI OR LLM OR machine learning OR deep learning OR 'open source model'"
+  hits_per_page: 20
